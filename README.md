@@ -1,37 +1,52 @@
-# Jagadeeswar Reddy Chennuru
+<a href="https://jagadeeswar-reddy-c.github.io/JrPortfolio/"><img src="./assets/jrc-profile.svg" width="100%" alt="Jagadeeswar Reddy Chennuru — Software and machine learning engineer based in Germany"></a>
 
-**Software developer · Machine learning · Embedded systems**  
-Master’s student in Computer Science based in Germany
+<p align="center">
+  <a href="https://jagadeeswar-reddy-c.github.io/JrPortfolio/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://jagadeeswar-reddy-c.github.io/JrPortfolio/#lab"><strong>Interactive demos ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/chennuru-jagadeeswar-reddy/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Jagadeeswar-reddy-c?tab=repositories"><strong>Repositories ↗</strong></a>
+</p>
 
-[Portfolio](https://jagadeeswar-reddy-c.github.io/JrPortfolio/) · [LinkedIn](https://www.linkedin.com/in/chennuru-jagadeeswar-reddy/) · [All repositories](https://github.com/Jagadeeswar-reddy-c?tab=repositories)
+## `01` About me
 
-I build software that connects machine learning models with the hardware they run on. At **P8S (Problems Infinity Solutions)**, a startup I’m building, I’m exploring how to run AI models locally across GPUs with different memory limits and processing speeds.
+I’m a computer science master’s student in Germany and a founder of **P8S (Problems Infinity Solutions)**. I build software for local AI inference, medical imaging and connected devices.
 
-At **Perceptive Informatics**, I worked on medical imaging workflows, including DICOM processing and integrating segmentation algorithms into existing systems.
+At **Perceptive Informatics**, I worked on integrating segmentation algorithms into DICOM imaging workflows. At **NIELIT**, I connected field sensors to a dashboard and analysed more than 10,000 readings.
 
-## Selected projects
+## `02` Selected projects
 
-| Project | What it does |
-| --- | --- |
-| [ASTRA](https://github.com/Jagadeeswar-reddy-c/ASTRA) | Checks GPU compatibility and plans how to split a model across GPUs. You can try the planner with simulated hardware. |
-| [Smart Routine Mirror](https://github.com/Jagadeeswar-reddy-c/smart-routine-mirror) | Uses an ESP32-S3 and fingerprint recognition to show each person their schedule, weather and news on a shared device. |
-| [USGS Satellite Imagery](https://github.com/Jagadeeswar-reddy-c/USGS) | Automates satellite image downloads with Python for geospatial analysis. |
-| [Traffic Prediction](https://github.com/Jagadeeswar-reddy-c/Traffic_Prediction) | Uses machine learning to forecast traffic on a road. |
+### [ASTRA ↗](https://github.com/Jagadeeswar-reddy-c/ASTRA)　·　Local AI inference
 
-### Inside ASTRA
+**When does adding another GPU actually make inference faster?** ASTRA estimates how much of a model each GPU can hold and how much time the GPUs spend exchanging data. You can experiment with different setups using simulated hardware.
 
-When does splitting a model across GPUs actually make inference faster? The [tensor planner](https://github.com/Jagadeeswar-reddy-c/ASTRA/blob/main/src/astra/planner/tensor.py) accounts for both memory capacity and the time GPUs spend exchanging data. The [tests](https://github.com/Jagadeeswar-reddy-c/ASTRA/blob/main/tests/unit/test_tensor.py) cover different GPU connections and memory limits.
+[Explore the planner](https://github.com/Jagadeeswar-reddy-c/ASTRA/blob/main/src/astra/planner/tensor.py) · [Read the tests](https://github.com/Jagadeeswar-reddy-c/ASTRA/blob/main/tests/unit/test_tensor.py) · [See CI runs](https://github.com/Jagadeeswar-reddy-c/ASTRA/actions)
 
-[View ASTRA’s CI runs](https://github.com/Jagadeeswar-reddy-c/ASTRA/actions)
+| Project | What I built |
+| :--- | :--- |
+| [Smart Routine Mirror](https://github.com/Jagadeeswar-reddy-c/smart-routine-mirror) | A personalised morning dashboard that uses an ESP32-S3 and fingerprint recognition to switch between users. |
+| [USGS Satellite Imagery](https://github.com/Jagadeeswar-reddy-c/USGS) | A Python tool that automates satellite image downloads for geospatial analysis. |
+| [Traffic Prediction](https://github.com/Jagadeeswar-reddy-c/Traffic_Prediction) | A machine learning pipeline for forecasting road traffic. |
 
-## Tools I use
+## `03` Research
 
-- **Languages** — Python, C, C++, Java, JavaScript, SQL and PHP
-- **Machine learning and vision** — PyTorch, TensorFlow, scikit-learn and OpenCV
-- **Data analysis** — NumPy, pandas, SciPy, Matplotlib and Power BI
-- **Web and APIs** — FastAPI, Flask, HTML, CSS, Bootstrap and MySQL
-- **Development and deployment** — Git, Linux, Docker, GitHub Actions, AWS and Jupyter
+**From satellite imagery to vector maps**  
+I co-authored an IEEE conference paper on using neural networks to turn satellite images into vector maps. My work included experiments, evaluation metrics and analysis.
 
-## Research and collaboration
+[Read the paper ↗](https://doi.org/10.1109/MIGARS67156.2025.11231927) · [Explore the visual comparison ↗](https://jagadeeswar-reddy-c.github.io/JrPortfolio/#research)
 
-I’ve published deep learning research with IEEE. I’m interested in collaborating on local AI inference, computer vision and embedded systems. [Connect with me on LinkedIn](https://www.linkedin.com/in/chennuru-jagadeeswar-reddy/).
+## `04` Toolkit
+
+`Python` `C++` `PyTorch` `OpenCV` `FastAPI` `SQL` `Linux` `Docker` `GitHub Actions`
+
+<details>
+<summary>More languages, frameworks and tools</summary>
+
+- **Languages** — C, Java, JavaScript and PHP
+- **Machine learning and data** — TensorFlow, scikit-learn, NumPy, pandas, SciPy, Matplotlib, Jupyter and Power BI
+- **Web and infrastructure** — Flask, HTML, CSS, Bootstrap, MySQL, Git and AWS
+
+</details>
+
+---
+
+**Interested in local AI, computer vision or embedded systems?** [Let’s connect on LinkedIn ↗](https://www.linkedin.com/in/chennuru-jagadeeswar-reddy/)
